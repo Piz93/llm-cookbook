@@ -140,7 +140,7 @@ soupsieve==2.5
 SQLAlchemy==2.0.24
 st-annotated-text==4.0.1
 stack-data==0.6.3
-streamlit==1.32.0
+streamlit==1.54.0
 streamlit-aggrid==0.3.4.post3
 streamlit-camera-input-live==0.2.0
 streamlit-card==1.0.0
